@@ -1,0 +1,55 @@
+newbot - Daily Levels Trading Bot
+Version 1.0
+
+DISCLAIMER AND LICENSE
+
+This software is provided as-is for educational and trading purposes. 
+The authors and contributors are not responsible for any financial losses, 
+damages, or other consequences resulting from the use of this software.
+
+KEY POINTS:
+===========
+
+1. EDUCATIONAL PURPOSE
+   This software is designed for educational purposes to demonstrate automated 
+   trading strategies on cryptocurrency derivatives.
+
+2. RISK ACKNOWLEDGMENT
+   - Cryptocurrency trading, especially using leverage, carries substantial risk
+   - You can lose money trading with this bot
+   - Use testnet extensively before trading real money
+   - Always start with small position sizes
+   - Never risk money you cannot afford to lose
+
+3. TESTING REQUIREMENTS
+   - Test all strategies on testnet/paper trading first
+   - Verify configuration thoroughly before live trading
+   - Monitor the bot constantly during initial deployment
+   - Have a manual kill-switch ready to stop the bot
+
+4. API SECURITY
+   - Keep your API keys confidential
+   - Use API keys with restricted permissions
+   - DO NOT share your config.json file
+   - Consider using testnet keys only
+
+5. SYSTEM REQUIREMENTS
+   - Stable internet connection required
+   - Computer must not be shut down while trading
+   - Consider running on a VPS for 24/7 operation
+   - Adequate system resources to run Python and maintain connections
+
+6. NO WARRANTY
+   This software is provided without any warranty or guarantee. The authors 
+   do not make any representation, express or implied, regarding functionality, 
+   reliability, or fitness for a particular purpose.
+
+7. USAGE AGREEMENT
+   By installing and using this software, you acknowledge and accept all risks 
+   associated with automated cryptocurrency trading. You agree that the authors 
+   are not liable for any damages or losses incurred.
+
+DISCLAIMER: Past performance is not indicative of future results. 
+The strategy may not work in all market conditions.
+
+USE AT YOUR OWN RISK.
